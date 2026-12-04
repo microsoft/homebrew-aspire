@@ -1,9 +1,9 @@
 cask "aspire" do
   arch arm: "arm64", intel: "x64"
 
-  version "17.0.0"
-  sha256 arm:   "9fa37e2ef4a537eca842a30c7bba3b503c62029568b041fed4d11ea62c36178f",
-         intel: "63088bc4e8dbbd28302a81ea5d5099cd0ddf181f3aa3dfaa98f0ca9ab1e8c0e9"
+  version "17.0.1"
+  sha256 arm:   "fdba2bef594bc463e0b0a00710b78a9175106ec1747aee49a477b270038adb8d",
+         intel: "c30b61e712eb8bda9ecb545c39329e9f9a5b25b0bf687b32f0c029a3097b93ac"
 
   url "https://github.com/microsoft/aspire/releases/download/v#{version}/aspire-cli-osx-#{arch}-#{version}.tar.gz"
   name "Aspire CLI"
